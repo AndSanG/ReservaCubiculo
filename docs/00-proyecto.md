@@ -2,11 +2,11 @@
 
 ## Nombre de la aplicación
 
-TODO: el nombre que aparece en su Figma.
+Reserva Cubiculos
 
 ## El problema
 
-TODO: en dos o tres frases, qué intenta hacer el usuario, dónde lo hace hoy y qué le cuesta. Es la "puerta de Norman" que eligieron en el Progreso 1.
+Hola mundo
 
 ## La interfaz original
 
